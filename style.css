@@ -275,7 +275,131 @@ body {
 color: #000;
 }
 }
+.categories {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    border: 1px solid #b5a58b;
+    direction: ltr;
+}
 
+.categories a {
+    display: block;
+    overflow: hidden;
+    border-right: 1px solid #b5a58b;
+}
+
+.categories img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.categories {
+    gap: 0;
+}
+
+.categories img {
+    border: none;
+}
+
+.categories a {
+    border: none;
+}
+
+.categories a:not(:last-child) {
+    border-right: 1px solid #888;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: normal;
+    margin: 50px 0 35px;
+}
+
+.round-categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    margin: 30px auto 60px;
+}
+
+.round-categories a {
+    text-decoration: none;
+    color: #222;
+    text-align: center;
+}
+
+.round-categories img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 2px solid #c5a44d;
+    object-fit: cover;
+    display: block;
+}
+
+.round-categories span {
+    display: block;
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+@media (max-width: 768px) {
+    .round-categories {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .round-categories img {
+        width: 85px;
+        height: 85px;
+    }
+}
+.round-categories {
+    flex-direction: row-reverse;
+}
+.round-categories a:hover {
+    color: #c5a44d;
+}
+.breadcrumb {
+    background: #faf9f3;
+    padding: 15px 30px;
+    text-align: right;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #333;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    margin: 0 8px;
+    color: #888;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 30px;
+}
+
+.product {
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+}
+
+.product p {
+    font-size: 18px;
+}
+.product p:first-of-type:hover {
+    color: #c5a44d;
+}
 
 
 
