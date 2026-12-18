@@ -1,0 +1,281 @@
+
+@font-face {
+    font-family: 'IranSans';
+    src: url('fonts/IRANSansXFaNum-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    direction: rtl;
+  font-family: 'IranSans', sans-serif;
+}
+
+.header {
+    width: 100%;
+    position: relative;
+    border-bottom: 1px solid #000000;
+    height: 120px;
+    padding: 0 35px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #000000;
+    font-size: 14px;
+}
+
+.contact {
+    display: flex;
+    gap: 20px;
+    bottom: 25px;
+
+}
+
+.contact span {
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.contact span:hover {
+    color: #c5a23a;
+}
+.icons {
+    position: absolute;
+    left: 35px;
+    top: 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    direction: ltr;
+}
+
+.icons img {
+    width: 21px;
+    height: 21px;
+    cursor: pointer;
+}
+
+.logo {
+    text-align: center;
+    margin: 4px 0;
+    top: 15px;
+    margin-top: 25px;
+}
+
+.logo img {
+    height: auto;
+    object-fit: contain;
+    width: 65px;
+}
+
+.li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    margin: 0;
+    z-index: 2;
+}
+
+.li li {
+    font-size: 14px;
+    color: #000000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.li li:hover {
+    color: #a8864e;
+}
+
+.price {
+    position: absolute;
+    left: 35px;
+    bottom: 25px;
+    font-size: 13px;
+    color: #000000;
+    z-index: 1;
+}
+.li li {
+    position: relative;
+}
+
+.li li::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    right: 0;
+    width: 0;
+    height: 2px;
+    background-color: #a8864e;
+    transition: 0.3s;
+}
+
+.li li:hover::after {
+    width: 100%;
+}
+
+.icons img {
+    width: 21px;
+    height: 21px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icons img:hover {
+    filter: brightness(0) saturate(100%) invert(66%) sepia(19%) saturate(850%) hue-rotate(7deg) brightness(88%) contrast(87%);
+}
+
+.banner {
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner picture {
+    display: block;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        width: 100%;
+        aspect-ratio: 0.92 / 1;
+        overflow: hidden;
+    }
+
+    .banner picture {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 100%;
+        object-fit: fill;
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 85px;
+        position: relative;
+        width: 100%;
+    }
+
+    .logo {
+        position: absolute;
+        right: 20%;
+        top: 10px;
+        margin: 0;
+    }
+
+    .logo img {
+        width: 50px;
+    }
+
+    .contact {
+        display: none;
+    }
+
+    .li {
+        display: none;
+    }
+
+    .icons {
+        position: absolute;
+        left: 20px;
+        top: 30px;
+        display: flex;
+        gap: 18px;
+    }
+
+    .icons img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .icons img:nth-child(2),
+    .icons img:nth-child(4) {
+        display: none;
+    }
+
+    .price {
+        position: absolute;
+        bottom: 5px;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .menu-toggle {
+        position: absolute;
+        right: 18px;
+        top: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 32px;
+        z-index: 1002;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        width: 32px;
+        height: 2px;
+        background: black;
+    }
+
+    .li.mobile-open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 85px;
+    right: 0;
+    left: 0;
+    width: 100%;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+    background: white;
+    z-index: 1000;
+    background-color: #fff;
+}
+
+.li.mobile-open li {
+    width: 100%;
+    padding: 18px 15px;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+    box-sizing: border-box;
+    background-color: #fff;
+color: #000;
+}
+}
+
+
+
+
