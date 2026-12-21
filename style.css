@@ -18,10 +18,13 @@ body {
 
 .header {
     width: 100%;
-    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     border-bottom: 1px solid #000000;
     height: 120px;
     padding: 0 35px;
+    background: white;
 }
 
 .top {
@@ -925,31 +928,26 @@ h2 {
     color: #c3a957;
 }
 @media (max-width: 768px) {
-
     .cartier-categories {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-around;
     }
-
     .cartier-categories div {
         width: 32%;
         margin-bottom: 25px;
     }
-
     .cartier-categories img {
         width: 100%;
         height: 100px;
         object-fit: contain;
     }
-
     .cartier-products {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         direction: rtl;
     }
-
     .cartier-products div {
     width: 48%;
     height: auto;
@@ -957,7 +955,6 @@ h2 {
     background: #f2f2f2;
     box-sizing: border-box;
     }
-
     .cartier-products img {
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -966,7 +963,6 @@ h2 {
     mix-blend-mode: multiply;
     height: 230px;
     }
-
    .cartier-products p {
     font-size: 14px;
     background: white;
@@ -975,5 +971,52 @@ h2 {
     }
     h1 {
     font-size: 30px !important;
+    }
+}
+.gift-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #f5efe8;
+    padding: 20px;
+}
+.gift-title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+.gift-box a {
+    width: 25%;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+.gift-box img {
+    width: 100%;
+    display: block;
+}
+@media (max-width: 768px) {
+    .gift-box {
+        padding: 0;
+        justify-content: flex-start;
+        width: 100%;
+        margin: auto;
+        height: 150px;
+        margin-top: 15px;
+    }
+    .gift-box a {
+        width: 50%;
+        margin: 0;
+        border: 1px solid black;
+        box-sizing: border-box;
+    }
+    .gift-box img {
+        width: 100%;
+        display: block;
+    }
+    .gift-title {
+        width: 100%;
+        text-align: center;
+        font-size: 22px;
     }
 }
