@@ -835,3 +835,22 @@ h2 {
     font-weight: normal;
     margin: 40px 0;
 }
+.cartier-categories {
+    display: flex;
+    flex-direction: row-reverse;
+    text-align: center;
+    margin: 20px 5%;
+    justify-content: center;
+}
+.cartier-categories div {
+    width: 14%;
+}
+.cartier-categories img {
+    width: 85%;
+    height: 160px;
+    object-fit: contain;
+}
+.cartier-categories p {
+    font-size: 15px;
+    margin-top: 10px;
+}
