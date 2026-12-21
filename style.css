@@ -771,3 +771,45 @@ h2 {
         width: 100%;
     }
 }
+
+.cartier-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #fcfaf2;
+    border: 2px dashed #c8b99e;
+    border-radius: 25px;
+    margin: 25px 5%;
+    padding: 15px;
+    height: 350px;
+    direction: ltr;
+    box-shadow: 0 0 0 35px #fcfaf2;
+}
+
+.cartier-img img {
+    width: 350px;
+}
+
+.cartier-text {
+    text-align: center;
+    color: #172f4a;
+}
+
+.cartier-text h2 {
+    font-size: 38px;
+}
+
+.cartier-text p {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.cartier-text a {
+    background: #c9b092;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 6px;
+    display: inline-block;
+}
