@@ -542,7 +542,11 @@ h2 {
     width: 100%;
 }
 }
-
+.product-line {
+    border: none;
+    border-top: 1px dashed #333;
+    margin: 20px 0;
+}
 .special-products {
     display: flex;
     direction: ltr;
