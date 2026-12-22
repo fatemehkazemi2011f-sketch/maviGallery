@@ -713,7 +713,7 @@ h2 {
     display: block;
     float: none;
     position: static;
-    font-size: 22px;
+    font-size: 16px;
     text-align: right;
     margin: 22px 0 10px;
     line-height: 1.6;
@@ -1189,8 +1189,8 @@ td{
     cursor: pointer;
 }
 .shop-title p {
-    font-size: 14px;
-    color: #777;
+    font-size: 40px;
+    color: #000000;
 }
 .shop-breadcrumb {
     background: #faf8ef;
@@ -1512,15 +1512,12 @@ td{
     text-align: center;
     background: #faf8ef;
 }
-
 .benefit img {
     width: 120px;
 }
-
 .benefit p {
     font-size: 18px;
 }
-
 .benefits-title {
     text-align: center;
     font-size: 38px;
@@ -1548,4 +1545,91 @@ td{
 }
 .bottom-area {
     background: #faf8ef;
+}
+.footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    direction: rtl;
+    background: #222;
+    color: white;
+    padding: 40px 25px;
+    gap: 30px;
+}
+.footer-column {
+    text-align: right;
+}
+.footer-column h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.footer-column p {
+    font-size: 14px;
+    margin: 15px 0;
+}
+.footer-column p {
+    color: white;
+}
+.footer-column p::first-letter {
+    color:#b39c51;
+}
+.footer-column p {
+    color: #999;
+    transition: 0.3s;
+}
+
+.footer-column p:hover {
+    color: white;
+    cursor: pointer;
+}
+.footer-column h3 {
+    color: #b39c51;
+}
+.footer-about {
+    max-width: 500px;
+    text-align: right;
+}
+.footer-about p {
+    color: #999;
+    font-size: 16px;
+    line-height: 2.5;
+}
+.footer-about {
+    flex: 0 0 100%;
+    width: 100%;
+    text-align: right;
+    order: 2;
+}
+.footer-logos {
+    order: 1;
+}
+.footer-about {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    text-align: right;
+    margin-top: 40px;
+}
+
+.footer-about h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    width: 100%;
+    max-width: none;
+    color: #999;
+    font-size: 17px;
+    line-height: 2.2;
+    text-align: right;
+    margin: 0;
+}
+.product-name {
+    font-size: 25px !important;
+    transition: 0.3s;
+}
+
+.product-name:hover {
+    color: #cdb257;
 }
