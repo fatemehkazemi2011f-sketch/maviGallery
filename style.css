@@ -94,7 +94,7 @@ body {
 }
 
 .li li {
-    font-size: 14px;
+    font-size: 17px;
     color: #000000;
     cursor: pointer;
     transition: 0.3s;
@@ -108,7 +108,7 @@ body {
     position: absolute;
     left: 35px;
     bottom: 25px;
-    font-size: 13px;
+    font-size: 17px;
     color: #000000;
     z-index: 1;
 }
@@ -1419,4 +1419,133 @@ td{
 .sets-title {
     margin-bottom: 25px;
 }
+}
+.about-section {
+    display: flex;
+    direction:ltr ;
+    align-items: center;
+    background: #faf8ef;
+    margin-top: 20px;
+}
+.about-text {
+    width: 50%;
+    text-align: center;
+    padding: 40px;
+}
+.about-text h2 {
+    font-size: 30px;
+    margin-bottom: 55px;
+}
+.about-text p {
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+    color: #444;
+}
+.about-image {
+    width: 40%;
+}
+.about-image img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+}
+.gallery-images {
+    display: flex;
+    direction: ltr;
+    align-items: flex-start;
+    margin-top: 40px;
+}
+.gallery-images img {
+    width: 16.66%;
+    height: 320px;
+    object-fit: cover;
+}
+.gallery-images img:nth-child(1),
+.gallery-images img:nth-child(6) {
+    margin-top: 60px;
+}
+.gallery-images img:nth-child(2),
+.gallery-images img:nth-child(5) {
+    margin-top: 30px;
+}
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column-reverse;
+    }
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+    .about-image img {
+        width: 100%;
+        height: auto;
+    }
+    .about-text {
+        padding: 20px;
+    }
+    .about-text h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+    .about-text p {
+        font-size: 16px;
+        line-height: 2;
+    }
+}
+@media (max-width: 768px) {
+    .gallery-images {
+        flex-wrap: wrap;
+        margin-top: 0;
+        gap: 0;
+    }
+    .gallery-images img {
+        width: 50%;
+        height: 200px;
+        margin: 0 !important;
+        display: block;
+    }
+}
+.benefits {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #faf8ef;
+}
+
+.benefit img {
+    width: 120px;
+}
+
+.benefit p {
+    font-size: 18px;
+}
+
+.benefits-title {
+    text-align: center;
+    font-size: 38px;
+    background: #faf8ef;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .benefits {
+        flex-wrap: wrap;
+    }
+    .benefit {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+    .benefit img {
+        width: 85px;
+    }
+    .benefit p {
+        font-size: 15px;
+    }
+    .benefits-title {
+        font-size: 22px;
+    }
+}
+.bottom-area {
+    background: #faf8ef;
 }
