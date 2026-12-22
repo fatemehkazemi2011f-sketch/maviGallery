@@ -1101,3 +1101,54 @@ td{
         font-size: 17px !important;
     }
 }
+.budget-products {
+    display: flex;
+    justify-content: space-between;
+    direction: rtl;
+}
+.budget-product {
+    width: 24%;
+    margin: 0 5px;
+    text-align: right;
+    background-color: white;
+}
+.budget-image {
+    width: 100%;
+    background-color: #f5f5f5;
+}
+.budget-image img {
+    width: 100%;
+    display: block;
+    mix-blend-mode: multiply;
+}
+.budget-product p {
+    font-size: 18px;
+    background-color: white;
+    margin: 15px 0;
+}
+.budget-name {
+    font-size: 24px !important;
+}
+.budget-name:hover {
+    color: #c9a227;
+}
+@media (max-width: 768px) {
+    .budget-products {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        direction: rtl;
+    }
+    .budget-product {
+        width: 48%;
+        margin: 10px 0;
+        box-sizing: border-box;
+    }
+    .budget-product p {
+        font-size: 14px;
+        text-align: center;
+    }
+    .budget-name {
+        font-size: 17px !important;
+    }
+}
